@@ -15,7 +15,13 @@ Una muestra de como seria .
 <img width="1363" height="694" alt="225" src="https://github.com/user-attachments/assets/b529021a-2edf-4f7e-819a-9d0e524d1d77" />
 
 De igual manera de pondrá a disponibilidad las versiones portables de cada programa que estarán en formato zip.
-Necesario tener instalado el JDK Para su ejecución. 
+Necesario tener instalado el JDK Para su ejecución.
+
+Enlace de CatalogoCarrerasUASD1 1.5
+https://mega.nz/file/kGgiEZCJ#HQDZFhMcSI6GHJv5ykEnhy3O3TI5simX3zjWLS3oV68
+
+Enlace de WebCatalogo Protatil.
+https://mega.nz/file/hGhEVKAT#QskJNnExxEbqONCqzpBU7nE9Vy4SNe66rT8APbBijhA
 
 Por parte del equipo lamentamos los inconvenientes.
 
