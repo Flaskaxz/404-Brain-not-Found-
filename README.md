@@ -2,6 +2,25 @@
 
 ## **Bienvenido al Repositorio Del Equipo 404:Brain Not Found**
 
+Antes de continuar lamentamos el mal uso de github ya que al intentar tener los dos proyectos en la plataforma
+creamos un error al momento del clonar el repositorio con su IDE preferido, lo que ocurre es que solo se copian
+las carpetas y los proyectos no inician.
+
+Lo que les recomendamos es que al momento de ingresar al repositorio hagan click en la opción de **Code** y luego 
+se dirijan a al opción de **Download Zip** y descarguen las carpetas del los proyectos y luego puden iniciar 
+el codigo y el programa en su IDE preferido.
+
+Una muestra de como seria .
+
+<img width="1363" height="694" alt="225" src="https://github.com/user-attachments/assets/b529021a-2edf-4f7e-819a-9d0e524d1d77" />
+
+De igual manera de pondrá a disponibilidad las versiones portables de cada programa que estarán en formato zip.
+Necesario tener instalado el JDK Para su ejecución. 
+
+Por parte del equipo lamentamos los inconvenientes.
+
+## **Con este punto aclarado continuamos.**
+
 **Instrucciones para el uso e instalación de cada uno de los programas.**
 
 
